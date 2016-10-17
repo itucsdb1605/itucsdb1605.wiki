@@ -25,6 +25,6 @@ Mesajlar sayfasında iş ilanlarına benzer bir şekilde bootstrapin _nav_, _nav
 
 ## Gruplar
 
-![Gruplar](https://web.itu.edu.tr/cobanmus15/gruplar.png)
+![Gruplar](https://web.itu.edu.tr/cobanmus15/grup.png)
 
 Gruplar sayfasında her kullanıcının yeni bir grup ekleme ve bütün grupları görüntüleme yetkisi bulunmakta. Grup silme yetkisini sadece yönetici üye(ler)e vermek için üst bara eklemek yerine grubun içine ekleyeceğim.
