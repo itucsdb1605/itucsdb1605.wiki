@@ -1,1 +1,1 @@
-# Ara Aşama 1
+# Ara Aşama
