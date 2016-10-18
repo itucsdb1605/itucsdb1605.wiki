@@ -1,4 +1,4 @@
-Bğlantılar
+Bağlantılar
 
 Makaleler
 
