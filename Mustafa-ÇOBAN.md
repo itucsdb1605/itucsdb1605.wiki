@@ -21,7 +21,7 @@ Projede benim sorumluluğumda olan başlıklar: **İş İlanları**, **Mesajlar*
 
 ![Mesajlar](https://web.itu.edu.tr/cobanmus15/mesajlar.png)
 
-Mesajlar sayfasında iş ilanlarına benzer bir şekilde bootstrapin _nav_, _nav-tabs_ ve _nav-justified_ classlarını kullanarak _mesaj gönder_, _gelen kutusu_ ve _gönderilenler_ kısımları yer almakta. Mesaj gönder kısmı navigation bardaki mesajlara tıklanıldığında görünecek default sayfa. Burada alıcının kullanıcı adı benzersiz olacağı için kolaylıkla database kısmında bulup ilgili mesajı o kullanıcıya iletmeyi hedeflemekteyim. Ayrıca kullanıcıya sayfaya gitmeden de bilgi vermek adına gelen mesaj sayısını bootstrapin _badge_ classı ile ekledim. Şu an için placeholder olarak 3 duruyor, database bağlantısı ile doğru sayıyı daha sonra ekleyeceğim.
+Mesajlar sayfasında iş ilanlarına benzer bir şekilde bootstrapin _nav_, _nav-tabs_ ve _nav-justified_ classları kullanılarak oluşturulan _mesaj gönder_, _gelen kutusu_ ve _gönderilenler_ kısımları yer almakta. Mesaj gönder kısmı navigation bardaki mesajlara tıklanıldığında görünecek default sayfa. Burada alıcının kullanıcı adı benzersiz olacağı için kolaylıkla database kısmında bulup ilgili mesajı o kullanıcıya iletmeyi hedeflemekteyim. Ayrıca kullanıcıya sayfaya gitmeden de bilgi vermek adına gelen mesaj sayısını bootstrapin _badge_ classı ile ekledim. Şu an için placeholder olarak 3 duruyor, database bağlantısı ile doğru sayıyı daha sonra ekleyeceğim.
 
 ## Gruplar
 
