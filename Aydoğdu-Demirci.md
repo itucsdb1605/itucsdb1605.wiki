@@ -4,4 +4,4 @@
 
 <h3 align="center">İş Ortakları sayfası için örnek iş ortağı şirketlere ait görseller slideshow olarak tasarlandı.</h3>
 
-![AraAsama2ScreenShot](http://i.hizliresim.com/lE6ZqX.png)
+<a href="http://imgh.us/abc123.png" target="_blank"><img src="http://imgh.us/abc123.png" /></a>
