@@ -1,4 +1,39 @@
-# Ara Aşama 2
+# **Ara Aşama 4**
+
+## İş İlanları Görüntüleme
+
+Sitedeki navigation bardan iş ilanlarına tıklandığında ilk olarak veritabanındaki bütün iş ilanları tablo olarak aşağıdaki şekilde kullanıcıya gösterilmektedir.
+![JobView](https://web.itu.edu.tr/cobanmus15/goruntule.png)
+
+## İş İlanı Ekleme
+
+![JobAdd1](https://web.itu.edu.tr/cobanmus15/ekle1.png)
+İş İlanı sayfasındaki 2. sekme yeni iş ilanı ekleme imkanı sunuyor. Bunun için kullanıcıdan Şirket İsmi, Pozisyon ve Maaş bilgisi alınıyor ve iş ilanının id'si serial olduğu için otomatik üretiliyor.
+Örnek ekran görüntüsü:
+![JobAdd2](https://web.itu.edu.tr/cobanmus15/ekle2.png)
+Ekle butonuna basıldığında girilen değerler veritabanına ekleniyor ve ilk sayfaya otomatik yönlendirme yaparak veritabanındaki güncel iş ilanları ekrana bastırılıyor.
+![JobAdd3](https://web.itu.edu.tr/cobanmus15/ekle3.png)
+
+## İş İlanı Güncelleme
+
+![JobUpdate1](https://web.itu.edu.tr/cobanmus15/guncelle2.png)
+İş ilanı güncelleme kısmında veritabanından bütün kayıtlar alınarak tablo oluşturuluyor, her satırın sonuna güncelle butonu ekleniyor. Bu şekilde kullanıcı güncellemek istediği kaydın satırındaki güncelle butonuna basarak o kaydın güncelleme sayfasına gidiyor.
+
+![JobUpdate2](https://web.itu.edu.tr/cobanmus15/guncelle3.png)
+Bu sayfaya bir önceki sayfadan iş ilanının idsi ile erişiliyor ve bu id'ye karşılık gelen değerler veritabanından çekilerek kullanıcıya o kaydın eski değerleri gösteriliyor. Bu değerler silinerek yeni değerleri girdikten sonra güncelle butonuna basılarak o kayıt güncelleniyor.
+
+## İş İlanı Silme
+
+![JobDelete1](https://web.itu.edu.tr/cobanmus15/sil1.png)
+İş ilanı silme kısmında yine veritabanından bütün kayıtlar çekilerek bir tablo oluşturuluyor ve her satırda en son sütunda bir checkbox yer alıyor ve kullanıcı silmek istediği kayıtların satırlarındaki checkboxlara basıp en son sil butonuna bastığında checkboxı seçili bütün kayıtlar veritabanından siliniyor ve yeni hali tekrar aynı sayfada gösteriliyor.
+![JobDelete2](https://web.itu.edu.tr/cobanmus15/sil2.png)
+
+
+
+
+-------------
+
+# **Ara Aşama 2**
 
 ## Taban Sayfa Şablonu
 
