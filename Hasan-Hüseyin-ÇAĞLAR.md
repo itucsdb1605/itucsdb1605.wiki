@@ -15,9 +15,11 @@
 Makaleler Sayfası üzerinden "articles" tablosunda seçim, ekleme, silme ve güncelleme işlemleri yapılmıştır.
 
 ### Seçim
-
+![](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/milestone4Articles/m_a_4_1.png)
 ### Ekleme
-
+![](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/milestone4Articles/m_a_4_2.png)
 ### Güncelleme
-
+![](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/milestone4Articles/m_a_4_3.png)
+![](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/milestone4Articles/m_a_4_4.png)
 ### Silme
+![](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/milestone4Articles/m_a_4_5.png)
