@@ -10,3 +10,14 @@
 
 ### Etkinlikler
 ![](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/activities.png)
+
+#  **Ara Aşama 4**
+Makaleler Sayfası üzerinden "articles" tablosunda seçim, ekleme, silme ve güncelleme işlemleri yapılmıştır.
+
+### Seçim
+
+### Ekleme
+
+### Güncelleme
+
+### Silme
