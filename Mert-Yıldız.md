@@ -71,3 +71,34 @@ Bu sayfada sitede yer alacak şirketler hakkında çeşitli bilgiler (Çalışan
 ![select-4](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/sec10.png)
 
 ![select-4](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/g%C3%BCncelsec.png)
+
+
+
+# Ara Aşama 5
+
+###Ekleme
+**Formdaki tüm değerler girildiğinde tablolara ekleme işleme yapılır. Tablo oluşturulurken 42 değer initialize edildiğinden dolayı ilk eklenen satır 43. satır olur. Bu aşamada ekleme için üniversitenin türünü elle girmesi yerine radio button'dan seçmesi değişikliği yapıldı** 
+
+![add-select](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/ekle-sec.png)
+
+
+###Seçme
+**Seçme işleminde ise eskisinde olan kullanıcıdan id değeri istenerek yapılan seçme işlemi kaldırıldı. Bunun yerine arayüz, üniversitenin şehrine ve türüne göre seçme yapılabilmesini sağlayacak şekilde güncellendi.**
+
+**Örneğin: İstanbul'daki "Devlet" üniversitelerini seçersek açılacak olan yeni sayfa şu şekilde olur:**
+ 
+![select](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/secme-ekrani.png)
+
+
+![delete-update](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/sil-guncelle.png)
+
+### Silme
+**Silme işlemi id kullanarak değil, her üniversite için tablonun ilgili satırına bir checkbox konularak bu checkbox'ın durumuna göre yapıldı. Silinmek istenen üniversiteler işaretlenmeli ve tablonun altındaki "Sil" butonuna basılarak silme işlemi gerçekleştirilmelidir. Bu şekilde aynı anda birden fazla kayıtta silinebilir**
+
+![delete](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/sil.png)
+
+###Güncelle
+**Güncelleme işlemi ise yine öncekinden farklı olarak arayüzsel olarak değiştirildi. Tabloda her üniversite için ilgili satıra bir "Güncelle" linki koyuldu. Güncellenmek istenen üniversitenin linkine tıklandığında yeni bir pencerede güncelleme ekranı açılır ve yeni bilgiler girilerek "Güncelle" butonuna basıldığında yeni hali tablonun son satırına güncellemiş halde eklenmiş olur.**
+
+![update](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/gunc_ekrani.png)
+
