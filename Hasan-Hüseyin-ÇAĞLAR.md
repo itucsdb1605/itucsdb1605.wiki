@@ -25,4 +25,20 @@ Makaleler Sayfası üzerinden "articles" tablosunda seçim, ekleme, silme ve gü
 ![](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/milestone4Articles/m_a_4_5.png)
 
 #  **Ara Aşama 5**
-Makaleler Sayfasına Üniversite tablosundan foreign key kullanılarak bilgi eklenmiştir. Toplu ve tekli seçim, toplu ve tekli silme, ekleme ve güncelleme işlemleri yapılabilmektedir.
+Makaleler Sayfasına Üniversite tablosundan foreign key kullanılarak bilgi eklenmiştir. Toplu ve tekli seçim, toplu ve tekli silme, ekleme ve güncelleme işlemleri yapılabilmektedir. Güncelleme sırasında Makale No, Kullanıcı No sadece okunabilir yapıdadır.
+
+**Genel Görünüm **
+
+![](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/Milestone5Articles/milestone5Articles_1.png)
+
+**Ekleme İşlemleri**
+
+![](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/Milestone5Articles/milestone5Articles_2.png)
+
+**Silme İşlemleri**
+
+![](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/Milestone5Articles/milestone5Articles_3.png)
+
+**Güncelleme İşlemleri**
+
+![](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/Milestone5Articles/milestone5Articles_4.png)
