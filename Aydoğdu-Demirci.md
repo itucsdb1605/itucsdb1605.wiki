@@ -1,7 +1,7 @@
-<h1 align="center"> Ara Aşama 2 İçin Ekran Görüntüsü</h1>
+<h1 align="center"> Ara Aşama 4 İçin Ekran Görüntüsü</h1>
 
-<h2 align="center">Kategoriler sekmesine "İş Ortakları" başlığı eklendi ve bu başlığa ilişkin sayfa oluşturuldu.</h2>
+<h2 align="center">Ekleme, silme ve güncelleme işlemleri implement edildi.</h2>
 
-<h3 align="center">İş Ortakları sayfası için örnek iş ortağı şirketlere ait görseller slideshow olarak tasarlandı.</h3>
+<h3 align="center"></h3>
 
-<a href="http://imgh.us/abc123.png" target="_blank"><img src="http://imgh.us/abc123.png" /></a>
+<a href="http://hizliresim.com/0l762Z"><img src="http://i.hizliresim.com/0l762Z.png"></a>
