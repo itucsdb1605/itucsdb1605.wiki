@@ -1,18 +1,23 @@
 # **Ara Aşama 5**
 
 Bu aşamada grup tablosu oluşturuldu ve iş ilanları için kullanılan jobs tablosuna id dış anahtarı ile bağlandı. Grupları Görüntüleme, Ekleme, Silme, Güncelleme işlemleri için örnek sayfalar aşağıda gösterilmiştir:
-![JobView](https://web.itu.edu.tr/cobanmus15/goruntule.png)
 
-![JobView](https://web.itu.edu.tr/cobanmus15/goruntule.png)
+## Grupları Görüntüleme
 
-![JobView](https://web.itu.edu.tr/cobanmus15/goruntule.png)
+![](https://web.itu.edu.tr/cobanmus15/grupview.png)
+## Yeni Grup Oluşturma
 
-![JobView](https://web.itu.edu.tr/cobanmus15/goruntule.png)
+![](https://web.itu.edu.tr/cobanmus15/groupcreate.png)
+## Grupları Güncelleştirme
 
-![JobView](https://web.itu.edu.tr/cobanmus15/goruntule.png)
+![](https://web.itu.edu.tr/cobanmus15/update1.png)
 
-![JobView](https://web.itu.edu.tr/cobanmus15/goruntule.png)
+![](https://web.itu.edu.tr/cobanmus15/update2.png)
+## Grupları Silme
 
+![](https://web.itu.edu.tr/cobanmus15/delete1.png)
+
+![](https://web.itu.edu.tr/cobanmus15/deletelast.png)
 
 
 # **Ara Aşama 4**
