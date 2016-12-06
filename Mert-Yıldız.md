@@ -102,3 +102,4 @@ Bu sayfada sitede yer alacak şirketler hakkında çeşitli bilgiler (Çalışan
 
 ![update](https://github.com/itucsdb1605/itucsdb1605/blob/master/static/images/gunc_ekrani.png)
 
+###NOT: EKLEME VE SEÇME İŞLEMLERİNDE DENEME YAPARKEN INPUT OLARAK GİRİLEN ŞEHİR İSİMLERİNİN İLK HARFLERİNİN BÜYÜK HARFLE YAZILMASI GEREKMEKTEDİR.
